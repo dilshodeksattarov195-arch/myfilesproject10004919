@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "databasecync",
+        "uuid": 49057187,
+        "checksum": "8jw38o"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": false,
+        "mode": "staging"
+    }
+}
